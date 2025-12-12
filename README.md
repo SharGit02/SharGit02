@@ -1,6 +1,6 @@
 ![logo](https://github.com/SharGit02/SharGit02/blob/main/Banner.png)
 
-# Greetings! This is Sharvari Hiwarkhedkar,
+# Greetings! 
 
 I'm a learner in the tech space, steadily building a strong foundation step by step. I value clarity, curiosity, and doing things the right way rather than rushing. My journey so far has been about understanding systems, strengthening problem-solving skills, and approaching challenges with thoughtfulness and intent.
 
